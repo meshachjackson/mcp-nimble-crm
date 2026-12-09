@@ -31,7 +31,7 @@ jobs:
           pip install -e ".[dev]"
 
       - name: Run unit tests (mocked, no credentials required)
-        run: pytest tests/test_client.py -v
+        run: pytest tests/test_client.py tests/test_tool_descriptions.py -v
 
   all-checks:
     name: All checks passed
